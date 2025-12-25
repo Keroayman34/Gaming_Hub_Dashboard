@@ -1,0 +1,159 @@
+html,
+body {
+    height: 100%;
+}
+
+body {
+    height: 100%;
+    background: linear-gradient(45deg, #ffbcd2, #ecdfe3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body.dimmed .logo {
+    filter: brightness(0.5) blur(2px);
+    transition: 0.5s;
+}
+
+
+
+.logo {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo h1 {
+    font-family: "Salsa", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 90px;
+    color: #fd0054;
+    margin: 0;
+    letter-spacing: 5px;
+    margin: auto;
+}
+
+.logo button,
+.overlay button {
+    font-family: "Salsa", cursive;
+    font-weight: 400;
+    font-style: normal;
+    background: turquoise;
+    padding: 20px;
+    border-radius: 8px;
+    border: none;
+    color: #fd0054;
+    font-size: 30px;
+    cursor: pointer;
+    margin: auto;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.logo button:hover {
+    background: #fd0054;
+    color: white;
+}
+
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    /* Darkens the background */
+    display: none;
+    /* Hidden initially */
+    flex-direction: column;
+    justify-content: flex-start;
+    /* Start from top, but with padding */
+    align-items: center;
+    z-index: 1000;
+    backdrop-filter: blur(5px);
+    /* Add blur for modern look */
+    overflow-y: auto;
+    /* Enable scrolling if needed */
+    padding-top: 120px;
+    /* Push content down as requested */
+    padding-bottom: 50px;
+}
+
+/* When the overlay is active */
+.overlay.active {
+    display: flex;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    width: 90%;
+    max-width: 1600px;
+    margin: 0 auto;
+    perspective: 1000px;
+    /* Depth effect */
+}
+
+.game-card {
+    width: 280px;
+    /* Fixed consistent width */
+    height: 200px;
+    /* Fixed consistent height */
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    border-radius: 20px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    /* Bouncy premium feel */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    opacity: 0.95;
+    overflow: hidden;
+    position: relative;
+}
+
+.game-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-15px) scale(1.05);
+    box-shadow: 0 20px 40px rgba(253, 0, 84, 0.3);
+    /* Brand color glow */
+    z-index: 10;
+    opacity: 1;
+}
+
+.game-card:hover img {
+    transform: scale(1.15);
+}
+
+#closeBtn {
+    margin-top: 40px;
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+    padding: 10px 40px;
+    border-radius: 30px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#closeBtn:hover {
+    background: white;
+    color: #fd0054;
+    transform: scale(1.05);
+}

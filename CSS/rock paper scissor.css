@@ -1,0 +1,90 @@
+:root {
+    --bg: #f2f2f2;
+    --card: #ffffff;
+    --text: #111;
+    --btn: #667eea;
+    --btn-hover: #556cd6;
+}
+
+body.dark {
+    --bg: #1f1f1f;
+    --card: #2b2b2b;
+    --text: #f5f5f5;
+    --btn: #3f6df6;
+    --btn-hover: #2f55c7;
+}
+
+body {
+    /* Uses common gradient background by default */
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+body.dark {
+    background: var(--bg);
+    /* Override with dark color */
+    color: var(--text);
+}
+
+.game-card {
+    padding: 30px;
+    width: 320px;
+    text-align: center;
+    position: relative;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+h2 span {
+    font-size: 14px;
+    color: #666;
+}
+
+.result {
+    font-size: 1.8rem;
+    /* Enhanced Visibility */
+    font-weight: 800;
+    /* Bold */
+    margin: 20px 0;
+    color: #333;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    min-height: 40px;
+    /* Prevent jump */
+}
+
+.hands {
+    font-size: 50px;
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.choice {
+    flex: 1;
+    padding: 10px;
+    /* Reduced padding for coordination */
+    font-size: 0.9rem;
+    /* Common button styles apply for look */
+}
+
+.reset-btn {
+    margin-top: 25px;
+    width: 100%;
+}
+
+/* Remove unused theme-btn */
